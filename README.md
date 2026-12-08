@@ -4,7 +4,7 @@ Danzay, the French envoy in Denmark, reports the king's preparations at sea and 
 
 **Read: 125 of 129 cipher words (96.9%).** This is a fuller reading of a letter already partly deciphered, not a first decipherment. The [French reading](reading_fr.md) and [English translation](translation_en.md) include the clear prose and mark the four remaining cipher-word holes. The [transcription](transcription.txt) and [literal decryption](decryption.txt) carry corresponding labels for each cipher line; the [key](key.json) shows the assigned values and [word ledger](words.tsv) the count.
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24965251](https://doi.org/10.5281/zenodo.24965251) (all versions; v1.0.0 is [10.5281/zenodo.24965252](https://doi.org/10.5281/zenodo.24965252)).
 
 ## Manuscript and earlier work
 
